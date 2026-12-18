@@ -64,6 +64,6 @@ AWS (CloudFormation, S3, IAM, CloudFront, API Gateway, Lambda, DynamoDB, EventBr
 Code · agentes de IA · Mermaid · Git/GitHub
 
 ---
-[O seu nome] · [link do seu LinkedIn]
+Wagner Oliveira  · www.linkedin.com/in/wagnerop
 
 Construído na prática durante o AI Agents Bootcamp (The Cloud Bootcamp).
